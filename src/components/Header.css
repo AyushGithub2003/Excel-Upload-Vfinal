@@ -1,0 +1,54 @@
+/* src/components/Header.css */
+.header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+  padding: 18px 36px;
+  margin: 24px auto 0 auto;
+  max-width: 98vw;
+  min-height: 64px;
+}
+.wissen-logo {
+  height: 38px;
+  display: block;
+}
+.header-title-block {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.header-title-main {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1976d2;
+  letter-spacing: 0.01em;
+}
+.header-title-sub {
+  font-size: 1rem;
+  color: #888;
+  font-weight: 400;
+  margin-top: 2px;
+}
+.header-theme-btn {
+  margin-left: auto;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+}
+
+@media (max-width: 600px) {
+  .header-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px 10px;
+  }
+  .header-title-block {
+    align-items: flex-start;
+    margin-top: 8px;
+  }
+} 
