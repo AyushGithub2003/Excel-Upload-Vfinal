@@ -1,4 +1,4 @@
-# 📂 Excel File Uploader
+# Excel File Uploader
 
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
@@ -6,63 +6,63 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 ![Status](https://img.shields.io/badge/Status-Active-success)
 
-> 🚀 A modern **Excel File Uploader** built using **React + TypeScript + Vite**.  
-> Upload, preview, and manage Excel files instantly with a clean, responsive UI.
+A modern **Excel File Uploader** built using **React + TypeScript + Vite**.  
+Upload, preview, and manage Excel files instantly with a clean and responsive UI.
 
 ---
 
-## ✨ Features
+## Features
 
-✅ Upload `.xlsx` or `.xls` Excel files  
-✅ Parse and preview Excel data in real-time  
-✅ File validation (type, size, errors)  
-✅ Responsive and modern UI  
-✅ Clear or re-upload anytime  
-✅ Built-in ESLint + Prettier setup  
-✅ Lightning-fast Vite HMR ⚡  
-✅ 100% TypeScript type safety 🧠  
-
----
-
-## 🧠 Tech Stack
-
-| 🧩 Technology | 💡 Purpose |
-|----------------|-------------|
-| ⚛️ **React** | Frontend library for UI |
-| 🧠 **TypeScript** | Type safety and scalability |
-| ⚡ **Vite** | Super-fast dev environment |
-| 📊 **SheetJS (xlsx)** | Parse and read Excel files |
-| 🎨 **Tailwind CSS** *(optional)* | Clean and responsive styling |
-| 🧹 **ESLint + Prettier** | Code quality and formatting |
+- Upload `.xlsx` or `.xls` Excel files  
+- Parse and preview Excel data in real-time  
+- Validate file type and size  
+- Responsive and minimal UI  
+- Option to clear or re-upload files  
+- Built-in ESLint + Prettier setup  
+- Powered by Vite for fast development and HMR  
+- Fully type-safe using TypeScript  
 
 ---
 
-## 🛠️ Getting Started
+## Tech Stack
 
-### 1️⃣ Clone the Repository
+| Technology | Purpose |
+|-------------|----------|
+| React | Frontend UI framework |
+| TypeScript | Static typing for scalability |
+| Vite | Fast build tool and dev server |
+| SheetJS (xlsx) | Parse and read Excel files |
+| Tailwind CSS *(optional)* | Clean, responsive styling |
+| ESLint + Prettier | Code quality and formatting |
+
+---
+
+## Getting Started
+
+### Clone the Repository
 
 ```bash
 git clone https://github.com/<your-username>/excel-uploader.git
 cd excel-uploader
 ```
 
-### 2️⃣ Install Dependencies
+### Install Dependencies
 
 ```bash
 npm install
 ```
 
-### 3️⃣ Run the Development Server
+### Run the Development Server
 
 ```bash
 npm run dev
 ```
 
-Open your browser at 👉 **[http://localhost:5173](http://localhost:5173)**
+Then open your browser at [http://localhost:5173](http://localhost:5173)
 
 ---
 
-## 📁 Folder Structure
+## Folder Structure
 
 ```
 excel-uploader/
@@ -86,9 +86,9 @@ excel-uploader/
 
 ---
 
-## 🧩 ESLint Configuration
+## ESLint Configuration
 
-Enable **type-aware linting** for production-grade code:
+Enable type-aware linting for better production quality:
 
 ```js
 export default tseslint.config({
@@ -106,7 +106,7 @@ export default tseslint.config({
 })
 ```
 
-You can also add **React-specific lint rules**:
+You can also add React-specific lint rules:
 
 ```bash
 npm install eslint-plugin-react-x eslint-plugin-react-dom --save-dev
@@ -131,24 +131,24 @@ export default tseslint.config({
 
 ---
 
-## 🧠 How It Works
+## How It Works
 
-1️⃣ Select an Excel file (`.xlsx` or `.xls`)  
-2️⃣ The app uses **SheetJS (xlsx)** to parse and read its data  
-3️⃣ Data is displayed instantly in a beautiful, responsive table  
-4️⃣ You can clear or upload another file anytime  
+1. Select an Excel file (`.xlsx` or `.xls`)  
+2. The app uses **SheetJS (xlsx)** to parse and extract data  
+3. Data is displayed in a responsive table  
+4. You can clear or upload another file anytime  
 
 ---
 
-## 🧱 Build for Production
+## Build for Production
 
-To create an optimized production build:
+To build the project for production:
 
 ```bash
 npm run build
 ```
 
-To preview it locally:
+To preview the build locally:
 
 ```bash
 npm run preview
@@ -156,19 +156,14 @@ npm run preview
 
 ---
 
-## 🧾 License
+## License
 
 This project is licensed under the **MIT License**.  
 See the [LICENSE](LICENSE) file for details.
 
 ---
 
-## 💡 Author
+## Author
 
-👨‍💻 **Developed by [Your Name](https://github.com/<your-username>)**  
-📧 Contact: youremail@example.com  
-⭐ If you like this project, please **star the repo** and share your feedback!
-
----
-
-### 🌟 Made with ❤️ using React + TypeScript
+Developed by [Your Name](https://github.com/<your-username>)  
+If you find this project helpful, consider giving it a ⭐ on GitHub!
