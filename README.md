@@ -156,14 +156,6 @@ npm run preview
 
 ---
 
-## 📸 Demo Preview
-
-| 🖱️ Upload Excel | 📊 Data Preview |
-|------------------|----------------|
-| ![Upload Screen](https://via.placeholder.com/400x200?text=Upload+Excel+File) | ![Table Preview](https://via.placeholder.com/400x200?text=Excel+Data+Table) |
-
----
-
 ## 🧾 License
 
 This project is licensed under the **MIT License**.  
