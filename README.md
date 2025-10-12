@@ -156,14 +156,8 @@ npm run preview
 
 ---
 
-## License
-
-This project is licensed under the **MIT License**.  
-See the [LICENSE](LICENSE) file for details.
-
----
 
 ## Author
 
-Developed by [Your Name](https://github.com/<your-username>)  
+Developed by [Ayush K](https://github.com/<your-username>)  
 If you find this project helpful, consider giving it a ⭐ on GitHub!
